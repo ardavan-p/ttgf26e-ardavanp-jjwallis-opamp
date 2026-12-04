@@ -9,11 +9,14 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Basic 2-stage miller opamp. The first stage is a PMOS differential pair with an active NMOS currrent mirror load.
+The second stage is a basic NMOS common-source amplifier with PMOS current source load. Both stages are biased using
+a current mirror circuit.
 
 ## How to test
 
-Explain how to use your project
+To demonstrate its functionality, connect the `VOUT` pin to the `VINN` pin, and set `VINP` to 1.65V.
+You should see 1.65V at `VOUT`. This is a simple follower example.
 
 ## External hardware
 
