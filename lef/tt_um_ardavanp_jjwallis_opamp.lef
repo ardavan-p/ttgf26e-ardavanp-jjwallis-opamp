@@ -87,7 +87,7 @@ MACRO tt_um_ardavanp_jjwallis_opamp
     END
     PORT
       LAYER Metal4 ;
-        RECT 327.365 0.725 327.375 0.735 ;
+        RECT 325.820 0.000 328.820 1.000 ;
     END
   END VOUT
   PIN RC_MP
@@ -100,27 +100,27 @@ MACRO tt_um_ardavanp_jjwallis_opamp
         RECT 212.675 31.995 212.685 32.005 ;
     END
   END RC_MP
+  PIN VDPWR
+    ANTENNADIFFAREA 48.530098 ;
+    PORT
+      LAYER Metal4 ;
+        RECT 107.000 5.000 109.000 320.360 ;
+    END
+  END VDPWR
   PIN VINP
     ANTENNAGATEAREA 3.400000 ;
     PORT
       LAYER Metal4 ;
-        RECT 283.715 0.755 283.725 0.765 ;
+        RECT 282.140 0.000 285.140 1.000 ;
     END
   END VINP
   PIN VINN
     ANTENNAGATEAREA 3.400000 ;
     PORT
       LAYER Metal4 ;
-        RECT 240.015 0.735 240.025 0.745 ;
+        RECT 238.460 0.000 241.460 1.000 ;
     END
   END VINN
-  PIN VPWR
-    ANTENNADIFFAREA 48.530098 ;
-    PORT
-      LAYER Metal4 ;
-        RECT 107.000 5.000 109.000 320.360 ;
-    END
-  END VPWR
   PIN VGND
     ANTENNADIFFAREA 54.091198 ;
     PORT
@@ -147,10 +147,9 @@ MACRO tt_um_ardavanp_jjwallis_opamp
     END
   END uio_out[2]
   PIN ua[1]
-    ANTENNAGATEAREA 3.400000 ;
     PORT
       LAYER Metal4 ;
-        RECT 282.140 0.000 285.140 0.500 ;
+        RECT 283.635 0.495 283.645 0.505 ;
     END
   END ua[1]
   PIN ui_in[1]
@@ -190,10 +189,9 @@ MACRO tt_um_ardavanp_jjwallis_opamp
     END
   END uio_oe[3]
   PIN ua[2]
-    ANTENNAGATEAREA 3.400000 ;
     PORT
       LAYER Metal4 ;
-        RECT 238.460 0.000 241.460 0.500 ;
+        RECT 239.955 0.495 239.965 0.505 ;
     END
   END ua[2]
   PIN uio_out[0]
@@ -305,10 +303,9 @@ MACRO tt_um_ardavanp_jjwallis_opamp
     END
   END ua[3]
   PIN ua[0]
-    ANTENNADIFFAREA 53.099998 ;
     PORT
       LAYER Metal4 ;
-        RECT 325.820 0.000 328.820 0.500 ;
+        RECT 327.315 0.495 327.325 0.505 ;
     END
   END ua[0]
   PIN ena
@@ -11467,8 +11464,7 @@ MACRO tt_um_ardavanp_jjwallis_opamp
         RECT 303.270 32.860 303.530 33.120 ;
         RECT 304.390 32.860 304.650 33.120 ;
         RECT 305.510 32.860 305.770 33.120 ;
-        RECT 210.260 31.910 210.520 32.170 ;
-        RECT 211.260 31.910 211.520 32.170 ;
+        RECT 210.760 31.910 211.020 32.170 ;
         RECT 223.190 32.300 223.450 32.560 ;
         RECT 224.310 32.300 224.570 32.560 ;
         RECT 225.430 32.300 225.690 32.560 ;
@@ -12593,7 +12589,7 @@ MACRO tt_um_ardavanp_jjwallis_opamp
         RECT 305.500 33.130 305.780 33.970 ;
         RECT 222.060 32.850 305.780 33.130 ;
         RECT 221.500 32.290 305.220 32.570 ;
-        RECT 183.460 31.810 211.620 32.270 ;
+        RECT 183.460 31.810 211.510 32.270 ;
         RECT 212.480 31.810 213.500 32.270 ;
         RECT 221.500 31.450 221.780 32.290 ;
         RECT 305.500 32.010 305.780 32.850 ;
@@ -35790,18 +35786,9 @@ MACRO tt_um_ardavanp_jjwallis_opamp
         RECT 326.320 21.210 328.320 39.520 ;
         RECT 214.730 19.210 328.320 21.210 ;
         RECT 326.320 1.500 328.320 19.210 ;
-        RECT 238.460 0.745 241.460 1.500 ;
-        RECT 238.460 0.735 240.015 0.745 ;
-        RECT 240.025 0.735 241.460 0.745 ;
-        RECT 238.460 0.500 241.460 0.735 ;
-        RECT 282.140 0.765 285.140 1.500 ;
-        RECT 282.140 0.755 283.715 0.765 ;
-        RECT 283.725 0.755 285.140 0.765 ;
-        RECT 282.140 0.500 285.140 0.755 ;
-        RECT 325.820 0.735 328.820 1.500 ;
-        RECT 325.820 0.725 327.365 0.735 ;
-        RECT 327.375 0.725 328.820 0.735 ;
-        RECT 325.820 0.500 328.820 0.725 ;
+        RECT 238.460 1.000 241.460 1.500 ;
+        RECT 282.140 1.000 285.140 1.500 ;
+        RECT 325.820 1.000 328.820 1.500 ;
   END
 END tt_um_ardavanp_jjwallis_opamp
 END LIBRARY
