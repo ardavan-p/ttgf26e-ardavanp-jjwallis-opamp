@@ -101,6 +101,8 @@ MACRO tt_um_ardavanp_jjwallis_opamp
     END
   END RC_MP
   PIN VDPWR
+    DIRECTION INOUT ;
+    USE POWER ;
     ANTENNADIFFAREA 48.530098 ;
     PORT
       LAYER Metal4 ;
@@ -122,6 +124,8 @@ MACRO tt_um_ardavanp_jjwallis_opamp
     END
   END VINN
   PIN VGND
+    DIRECTION INOUT ;
+    USE GROUND ;
     ANTENNADIFFAREA 54.091198 ;
     PORT
       LAYER Metal4 ;
